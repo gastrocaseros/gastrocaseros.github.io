@@ -1,0 +1,11 @@
+---
+description: Preferir git con usuario gastrocaseros; gh solo cuando aporte.
+alwaysApply: true
+---
+
+# Git = gastrocaseros
+
+- Remotos: `GIT_SSH_COMMAND='ssh -i ~/.ssh/id_ed25519_gastrocaseros -o IdentitiesOnly=yes'`.
+- Push/fetch/merge/branches con **git**, no con `gh`, salvo que Oscar pida lo contrario.
+- Usar `gh` solo cuando valga la pena (crear/comentar PRs, checks CI, metadata).
+- Detalle: skill personal `gastrocaseros-ops`.

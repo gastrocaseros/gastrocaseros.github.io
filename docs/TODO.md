@@ -6,10 +6,9 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 
 | ID | Ítem | Notas |
 | --- | --- | --- |
-| W3 | CTR SIBO/IMO + pylori (titles/H1/CTA) | Ver backlog 04 § pendiente 5; validar vs GSC |
+| W3 | CTR SIBO/IMO + pylori (titles/H1/CTA) | Backlog (Oscar 2026-12-04: después del cierre). Ver 04 § pendiente 5; validar vs GSC |
 | W4 | GA4: `whatsapp_click` como key event | Fuera de repo; Oscar en GA4 |
 | W5 | Atribución recepción «¿cómo nos conoció?» | Operativo consultorio |
-| W6 | Commit fixes baseline: `trackWA('ubicacion_numero')` + footer Privacidad | Local dirty hasta que Oscar pida commit |
 
 ## Cerrados (reciente)
 
@@ -18,3 +17,4 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 | K1 | Kit agente: AGENTS + BUGBOT + bugbot.yaml + weekly docs | 2026-12-03 |
 | W1 | Bugbot ON dashboard | 2026-12-03 |
 | W2 | Automation semanal sáb | 2026-12-03 |
+| W6 | `trackWA('ubicacion_numero')` + footer Privacidad + sitemap | 2026-12-03 (`main`) |

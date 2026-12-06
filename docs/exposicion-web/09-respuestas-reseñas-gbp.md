@@ -24,3 +24,6 @@ Gracias Julieta por tu recomendación. Valoramos mucho que hayas destacado la at
 
 **Agostina Corcuera** (solo estrellas)  
 ¡Gracias Agostina por tu valoración! Cualquier consulta o turno, estamos en Caseros.
+
+### Luis Alberto (Local Guide, «El mejor»)
+¡Gracias Luis Alberto! Nos alegra mucho tu valoración. La Dra. Pest y el equipo seguimos a disposición en Caseros.

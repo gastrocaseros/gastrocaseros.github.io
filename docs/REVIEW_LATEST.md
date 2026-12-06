@@ -27,9 +27,9 @@ Build OK. Links/canonical/og/WA OK. Kit Bugbot + semanales cloud ya configurados
 
 ## 3. Necesito Oscar
 
-1. GBP: alinear horario a mar/jue 8:00–12:00 (ficha muestra «Opens 9 AM Tue»).
-2. GBP: responder reseña 5★ nueva + pedir más.
-3. GBP: 1–2 fotos nuevas si hace falta.
+1. GBP horario Opening hours OK (mar/jue 8:00–12:00). El «Opens 9 AM» en búsqueda era cache/stale.
+2. GBP: pegar respuesta a Luis Alberto (ver `09-respuestas-reseñas-gbp.md`) + seguir pidiendo reseñas.
+3. GBP fotos: solo si falta algo reciente (opcional).
 
 ## 4. Re-triar
 

@@ -7,8 +7,6 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 | ID | Ítem | Notas |
 | --- | --- | --- |
 | W3 | CTR SIBO/IMO + pylori (titles/H1/CTA) | Backlog (Oscar 2026-12-04: después del cierre). Ver 04 § pendiente 5; validar vs GSC |
-| W4 | GA4: `whatsapp_click` como key event | Fuera de repo; Oscar en GA4 |
-| W5 | Atribución recepción «¿cómo nos conoció?» | Operativo consultorio |
 
 ## Cerrados (reciente)
 
@@ -18,3 +16,5 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 | W1 | Bugbot ON dashboard | 2026-12-03 |
 | W2 | Automation semanal sáb | 2026-12-03 |
 | W6 | `trackWA('ubicacion_numero')` + footer Privacidad + sitemap | 2026-12-03 (`main`) |
+| W4 | GA4: `whatsapp_click` key event | 2026-12-06 (ya marcado; stream gastrocaseros) |
+| W5 | Atribución recepción (baseline) | 2026-12-06: mayoría Google búsqueda + recomendación; casi nulo IG/Maps |

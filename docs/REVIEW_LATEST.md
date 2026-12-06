@@ -16,14 +16,14 @@ Build OK. Links/canonical/og/WA OK. Kit Bugbot + semanales cloud ya configurados
 | --- | --- | --- |
 | Baja | WA número ubicación sin `trackWA` | Cerrado (`main`) |
 | Baja | `privacidad.html` en sitemap sin enlace | Cerrado: link en footers |
-| Media | CTR SIBO/pylori vs GSC | Backlog (W3) |
+| Media | CTR SIBO/pylori vs GSC | W3 copy listo; W3b validar en GSC |
 | Media | GA4 key event `whatsapp_click` | Cerrado (W4) |
 | Media | Atribución recepción | Cerrado baseline (W5): Google + recomendación |
 | Info | `print/` untracked | No versionar |
 
 ## 2. Puedo arreglar solo
 
-- Nada abierto. Copy CTR (W3) cuando Oscar lo priorice.
+- Nada de código. Tras deploy: mirar GSC query `imo caseros` (W3b).
 
 ## 3. Necesito Oscar
 
@@ -36,7 +36,7 @@ Build OK. Links/canonical/og/WA OK. Kit Bugbot + semanales cloud ya configurados
 | --- | --- |
 | W1 Bugbot ON | Cerrado (dashboard) |
 | W2 Automation semanal | Cerrado (3 automations) |
-| W3 CTR | Backlog |
+| W3 CTR | Copy 2026-12-06; W3b = validar GSC |
 | W4 GA4 | Cerrado |
 | W5 Atribución | Cerrado (baseline) |
 | K1 kit | Cerrado en `main` |

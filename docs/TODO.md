@@ -6,12 +6,13 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 
 | ID | Ítem | Notas |
 | --- | --- | --- |
-| W3 | CTR SIBO/IMO + pylori (titles/H1/CTA) | Backlog (Oscar 2026-12-04: después del cierre). Ver 04 § pendiente 5; validar vs GSC |
+| W3b | Validar CTR `imo caseros` / pylori en GSC | Post-deploy: 2–4 semanas vs baseline 05-gsc (115 imp / 0 clic) |
 
 ## Cerrados (reciente)
 
 | ID | Ítem | Cuándo |
 | --- | --- | --- |
+| W3 | CTR SIBO/IMO + pylori (titles/H1/CTA) | 2026-12-06 en `main`; W3b = validar GSC |
 | K1 | Kit agente: AGENTS + BUGBOT + bugbot.yaml + weekly docs | 2026-12-03 |
 | W1 | Bugbot ON dashboard | 2026-12-03 |
 | W2 | Automation semanal sáb | 2026-12-03 |

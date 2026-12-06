@@ -68,6 +68,7 @@ CSV en [`gsc-exports/`](gsc-exports/).
 
 1. Mantener Héroe = **SIBO/IMO + zona oeste/Caseros** (datos lo confirman).  
 2. Priorizar CTR de **imo caseros** (115 imp / 0 clics).  
+   - **Cambio 2026-12-06 (W3):** title SIBO → `Test IMO Caseros — turnos | Hidrógeno y metano | GastroCaseros`; description con “sin endoscopía” + WA; H1 lidera con IMO; CTA hero “turno IMO Caseros”. Pylori: title `… Caseros | Urea aire espirado`; H1/CTA alineados a geo + UBT. Validar en GSC a 2–4 semanas (W3b).
 3. No invertir en “endoscopia” ni keywords IOMA como promesa si no hay convenio claro.  
 4. H. pylori: mejorar posición solo con copy/FAQ; volumen bajo.  
 5. Mobile-first en cualquier cambio de snippet/title.

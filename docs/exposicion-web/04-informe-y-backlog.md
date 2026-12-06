@@ -56,7 +56,7 @@ Estado al **2026-11-14**. Estrategia de canales: [`10-estrategia-canales-tests.m
 11. ~~Bio IG H₂/CH₄~~ (producción de contenido: rama `instagram`; nombre perfil: pendiente celular).
 
 ### Pendiente corto plazo
-5. Sitio SEO: CTR SIBO/IMO (`imo caseros`) + landing pylori (title/H1/CTA WA).  
+5. ~~Sitio SEO: CTR SIBO/IMO (`imo caseros`) + landing pylori (title/H1/CTA WA)~~ — copy 2026-12-06; validar GSC (W3b).
 10. **E-E-A-T** (matrícula/bio/hospitales en web): diferido — OK Dra. Pest.  
 16. ~~**Atribución recepción:** “¿Cómo nos conoció?”~~ — baseline 2026-12-06: mayoría Google búsqueda + recomendación; casi nulo IG/Maps.  
 17. ~~GA4: marcar `whatsapp_click` como **key event**~~ (2026-12-06).  

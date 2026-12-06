@@ -58,11 +58,11 @@ Estado al **2026-11-14**. Estrategia de canales: [`10-estrategia-canales-tests.m
 ### Pendiente corto plazo
 5. Sitio SEO: CTR SIBO/IMO (`imo caseros`) + landing pylori (title/H1/CTA WA).  
 10. **E-E-A-T** (matrícula/bio/hospitales en web): diferido — OK Dra. Pest.  
-16. **Atribución recepción:** “¿Cómo nos conoció?” (Google / Maps / IG / recomendación).  
-17. GA4: marcar `whatsapp_click` como **key event**.  
+16. ~~**Atribución recepción:** “¿Cómo nos conoció?”~~ — baseline 2026-12-06: mayoría Google búsqueda + recomendación; casi nulo IG/Maps.  
+17. ~~GA4: marcar `whatsapp_click` como **key event**~~ (2026-12-06).  
 18. IG Insights 90d — checklist [`11-checklist-insights-ig.md`](11-checklist-insights-ig.md).  
 19. Highlights IG: Turnos → H. pylori → SIBO/IMO → Ubicación… (en app; detalle en rama `instagram`).  
-20. GBP: fotos nuevas + seguir pidiendo reseñas; NAP/servicios = web.
+20. GBP: ~~horario=web~~ · ~~NAP/servicios~~ · pedir reseñas ongoing · fotos nuevas **diferido** (sin material, 2026-12-06).
 
 ### Trimestre
 12. Re-sondeo Duck.ai / ChatGPT / Claude / Gemini / Google AI.  

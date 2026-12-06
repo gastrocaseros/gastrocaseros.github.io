@@ -117,8 +117,9 @@ Ver [`08-ga4-engagement.md`](08-ga4-engagement.md).
 ## 11. Limitaciones restantes
 
 - ChatGPT / Claude UI no sondeados a fondo (Duck.ai + GSC Gen AI sí).  
-- Sitio Héroe ya en `main`; falta E-E-A-T, CTR landings y atribución de canal en recepción.  
-- IG: Insights 90d pendientes — hipótesis “bajo engagement” alineada a cadencia + poco tráfico IG→sitio en GA4.
+- Sitio Héroe ya en `main`; CTR landings (W3) y atribución recepción (W5) hechos; E-E-A-T diferido.  
+- Plazo de resultados: home FAQ dice **48–72 hs**; landing SIBO **24–48 hs**; reseña Claudia “24 hs” — unificar (W7).  
+- IG: Insights 90d pendientes (#18) — hipótesis “bajo engagement” alineada a cadencia + poco tráfico IG→sitio en GA4.
 
 ## Archivos de esta carpeta
 

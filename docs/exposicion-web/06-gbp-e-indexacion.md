@@ -36,8 +36,8 @@ GBP ya nombra H₂/CH₄. El gap de IAs no es “falta el servicio en Maps”; e
 ### Reseñas (texto útil para citabilidad)
 
 - Roxana: Dra. Pest excelente, humana, confianza.  
-- Claudia: amables; **resultados a las 24 hs** (ventaja citable si es protocolo real — validar vs copy “48–72 hs” del sitio).  
+- Claudia: amables; **resultados a las 24 hs** (alineado con SIBO/IMO 24–48 hs; H. pylori es ~1 semana).  
 - Julieta / Natalia: empatía, atención cálida, Dra. Pest.  
 - Agostina: 5★ sin texto (Local Guide).
 
-**Acción:** responder reseñas; pedir más; alinear “tiempo de resultados” web ↔ realidad ↔ reseñas.
+**Acción:** responder reseñas; pedir más. Plazos web alineados 2026-12-06 (W7).

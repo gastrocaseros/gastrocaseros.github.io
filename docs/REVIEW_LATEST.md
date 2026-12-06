@@ -27,9 +27,8 @@ Build OK. Links/canonical/og/WA OK. Kit Bugbot + semanales cloud ya configurados
 
 ## 3. Necesito Oscar
 
-1. **W7:** ¿plazo real de informe PDF? (home 48–72 vs SIBO 24–48 vs reseña 24 hs).
-2. W8: Insights IG 90d cuando puedas (checklist 11).
-3. Fotos GBP: diferido. Pedir reseñas ongoing.
+1. W8: Insights IG 90d cuando puedas (checklist 11).
+2. Fotos GBP: diferido. Pedir reseñas ongoing.
 
 ## 4. Re-triar
 

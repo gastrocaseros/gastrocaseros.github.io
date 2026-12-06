@@ -104,7 +104,8 @@ Ver [`06-gbp-e-indexacion.md`](06-gbp-e-indexacion.md).
 
 - Indexación “3 no indexadas” = `index.html`, `privacidad.html` (noindex), `http://` home — **sin bloquear landings**.  
 - GBP: servicios **ya incluyen H₂/CH₄**; horario **jueves 8:00–12:30**; 5★/7 reseñas sin responder.  
-- Posible inconsistencia resultados: reseña “24 hs” vs web “48–72 hs”.
+- Plazo informes (confirmado 2026-12-06): SIBO/IMO **24–48 hs**; H. pylori **~1 semana**.  
+
 
 ## 10. Update GA4 (2026-11-12)
 
@@ -118,7 +119,8 @@ Ver [`08-ga4-engagement.md`](08-ga4-engagement.md).
 
 - ChatGPT / Claude UI no sondeados a fondo (Duck.ai + GSC Gen AI sí).  
 - Sitio Héroe ya en `main`; CTR landings (W3) y atribución recepción (W5) hechos; E-E-A-T diferido.  
-- Plazo de resultados: home FAQ dice **48–72 hs**; landing SIBO **24–48 hs**; reseña Claudia “24 hs” — unificar (W7).  
+- ~~Plazo de resultados~~ — W7 cerrado: SIBO/IMO 24–48 hs; H. pylori ~1 semana.  
+
 - IG: Insights 90d pendientes (#18) — hipótesis “bajo engagement” alineada a cadencia + poco tráfico IG→sitio en GA4.
 
 ## Archivos de esta carpeta

@@ -30,7 +30,7 @@ Usar en: title/H1 home (ajuste), landing SIBO, schema `availableService.name`, G
 
 - Test H. pylori UBT (landing ya fuerte en DDG).  
 - Consulta gastroenterológica particular / reintegros.  
-- Preparación detallada, duración 2–3 h, resultados 48–72 h.
+- Preparación detallada, duración 2–3 h, resultados SIBO/IMO 24–48 h (H. pylori ~1 semana).
 
 ### Mantener / no amplificar
 

@@ -11,6 +11,7 @@ CSS_MIN="./node_modules/.bin/cleancss"
 HTML_MIN_FLAGS=(
   --collapse-whitespace
   --remove-comments
+  --ignore-custom-comments '/^\s*\/?email_off\s*$/'
   --remove-optional-tags
   --remove-redundant-attributes
   --remove-script-type-attributes
@@ -32,6 +33,7 @@ mkdir -p dist/css dist/img
 cp -r img/* dist/img/ 2>/dev/null   || echo "  ↳ /img vacía o inexistente (ok)"
 cp logo.png    dist/              2>/dev/null   || echo "  ↳ logo.png no encontrado (ok)"
 cp favicon-32.png dist/           2>/dev/null   || echo "  ↳ favicon-32.png no encontrado (ok)"
+cp favicon.ico dist/              2>/dev/null   || echo "  ↳ favicon.ico no encontrado (ok)"
 cp apple-touch-icon.png dist/     2>/dev/null   || echo "  ↳ apple-touch-icon.png no encontrado (ok)"
 cp og-image.jpg dist/             2>/dev/null   || echo "  ↳ og-image.jpg no encontrado (ok)"
 cp robots.txt  dist/              2>/dev/null   || echo "  ↳ robots.txt no encontrado (ok)"
@@ -120,11 +122,18 @@ for src in "${HTML_SOURCES[@]}"; do
   fi
 done
 
-if [ ! -f dist/og-image.jpg ] || [ ! -f dist/favicon-32.png ] || [ ! -f dist/apple-touch-icon.png ]; then
-  echo "  ❌ ERROR: Faltan assets SEO (og-image.jpg / favicon-32.png / apple-touch-icon.png) en dist/"
+if [ ! -f dist/og-image.jpg ] || [ ! -f dist/favicon-32.png ] || [ ! -f dist/favicon.ico ] || [ ! -f dist/apple-touch-icon.png ]; then
+  echo "  ❌ ERROR: Faltan assets SEO (og-image.jpg / favicon-32.png / favicon.ico / apple-touch-icon.png) en dist/"
   VERIFY_OK=false
 else
   echo "  ✅ Assets SEO presentes en dist/"
+fi
+
+if grep -q "<!--email_off-->" dist/privacidad.html && grep -q "<!--/email_off-->" dist/privacidad.html; then
+  echo "  ✅ Marcadores email_off presentes en dist/privacidad.html"
+else
+  echo "  ❌ ERROR: dist/privacidad.html debe conservar <!--email_off--> para evitar el 404 de Cloudflare"
+  VERIFY_OK=false
 fi
 
 if [ ! -f dist/404.html ]; then

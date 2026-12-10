@@ -10,6 +10,16 @@
 
 **Las 3 páginas útiles (home, SIBO, pylori) están indexadas.** No hay crisis de indexación de landings.
 
+## Update 2026-12-10 — alerta GSC «Not found (404)»
+
+El mail de Search Console (2026-12-09) marca 1 URL nueva como 404. Las landings útiles siguen en 200.
+
+Causa en el HTML servido: Cloudflare Email Address Obfuscation reescribe los `mailto:` de `privacidad.html` a `/cdn-cgi/l/email-protection#…`. Googlebot pide `/cdn-cgi/l/email-protection` y recibe 404.
+
+Corrección en repo: comentarios `<!--email_off-->` en `privacidad.html` (el build los conserva), `Disallow: /cdn-cgi/` en `robots.txt`, `privacidad.html` fuera del sitemap (sigue `noindex`), y `favicon.ico` porque `/favicon.ico` devolvía 404.
+
+Tras el deploy: en GSC → Indexación → Páginas → Not found (404) → Validar corrección. Confirmar la URL exacta en esa lista.
+
 Nota UI: GSC muestra submenú **Performance → Generative AI** — vale exportar/capturar si hay datos de citas en AI Overviews.
 
 ## GBP — ficha

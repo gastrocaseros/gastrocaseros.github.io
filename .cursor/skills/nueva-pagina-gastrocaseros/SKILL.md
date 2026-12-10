@@ -43,7 +43,7 @@ Sitio estático: HTML en la raíz, estilos en `css/style.css`, deploy vía `npm 
   - Ajustar `MedicalWebPage.name` / `description` y `availableService.name` al estudio.
 - **CSS:** `link rel="stylesheet" href="css/style.css?v=YYYYMMDD"`.
 - **Analytics:** gtag `G-HDGFHLL04L` + función `trackWA(label)` (copiar de subpágina existente).
-- Favicon: `favicon-32.png`; apple-touch: `apple-touch-icon.png`.
+- Favicon: `/favicon.ico` y `favicon-32.png`; apple-touch: `apple-touch-icon.png`.
 
 Detalle de entidades y URLs: ver [reference.md](reference.md).
 

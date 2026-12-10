@@ -13,7 +13,7 @@ Sitio web institucional estático, optimizado para SEO y deploy en **https://gas
 | `img/` | Iconos SVG e ilustraciones |
 | `logo.png` | Logotipo |
 | `og-image.jpg` | Imagen Open Graph (1200×630) |
-| `favicon-32.png` / `apple-touch-icon.png` | Favicons |
+| `favicon.ico` / `favicon-32.png` / `apple-touch-icon.png` | Favicons |
 | `robots.txt` / `sitemap.xml` | Indexación |
 | `build-local.sh` | Build canónico (local y CI) |
 | `dist/` | **Salida de producción** (generada; no editar a mano) |

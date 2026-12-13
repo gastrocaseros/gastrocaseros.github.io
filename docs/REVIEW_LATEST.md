@@ -49,4 +49,4 @@ Semana productiva en `main`: copy CTR SIBO/IMO + pylori (W3), plazos reales de i
 
 ## Cómo correr la próxima
 
-Ver `docs/WEEKLY_REVIEW.md`. Cloud: Automations → Runs (sábados ~12 UTC).
+Ver `docs/WEEKLY_REVIEW.md`. Cloud: push `chore/weekly-review-YYYY-MM-DD` + PR; no merge. Issues deshabilitados: el PR es el aviso.

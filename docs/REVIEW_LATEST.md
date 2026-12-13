@@ -16,13 +16,13 @@ Semana productiva en `main`: copy CTR SIBO/IMO + pylori (W3), plazos reales de i
 | --- | --- | --- |
 | Info | Commits 06–10/12: SEO CTR, SLA informes, GSC 404, favicon `?v=`, deploy CI | En `main`; monitorear GSC 404 |
 | Media | CTR `imo caseros` / pylori vs baseline GSC | W3 en prod; **W3b** — ventana 2–4 sem (día ~6 post-deploy) |
-| Baja | `sitemap.xml` `lastmod` desactualizado vs deploy reciente | Corregido en chore 2026-12-12 |
+| Baja | `sitemap.xml` `lastmod` desactualizado vs deploy reciente | Corregido: `lastmod` 2026-12-10 (último cambio de páginas) |
 | Info | `404.html` sin enlace footer Privacidad | Aceptable (`noindex`); opcional después |
 | Info | `print/` local sin versionar | Sin cambio (no commitear) |
 
 ## 2. Puedo arreglar solo
 
-- Hecho: `lastmod` sitemap → 2026-12-12.
+- Hecho: `lastmod` sitemap → 2026-12-10.
 - Próximo solo-agente (cuando cierre ventana W3b): otra pasada GSC queries héroe; typos/links si aparecen.
 
 ## 3. Necesito Oscar

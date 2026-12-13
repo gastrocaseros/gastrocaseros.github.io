@@ -13,7 +13,7 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 
 | ID | Ítem | Cuándo |
 | --- | --- | --- |
-| — | Sitemap `lastmod` alineado a deploy dic-2026 | 2026-12-12 (revisión semanal) |
+| — | Sitemap `lastmod` alineado al último deploy de páginas | 2026-12-10 (ajuste en revisión 2026-12-12) |
 | — | GSC/CF: 404 email + favicon cache-bust + CI Pages split | 2026-12-10 en `main` |
 | W7 | Plazo informes PDF | 2026-12-06: SIBO/IMO 24–48 hs; H. pylori ~1 semana |
 | W3 | CTR SIBO/IMO + pylori (titles/H1/CTA) | 2026-12-06 en `main`; W3b = validar GSC |

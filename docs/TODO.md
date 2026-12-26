@@ -6,13 +6,14 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 
 | ID | Ítem | Notas |
 | --- | --- | --- |
-| W3b | Validar CTR `imo caseros` / pylori en GSC | Copy en prod desde 2026-12-06; revisar **~27-dic-2026–10-ene-2027** vs baseline 05-gsc (115 imp / 0 clic en `imo caseros`) |
+| W3b | Validar CTR `imo caseros` / pylori en GSC | Copy en prod desde 2026-12-06; ventana activa **~27-dic-2026–10-ene-2027** vs baseline 05-gsc (115 imp / 0 clic en `imo caseros`) |
 | W8 | IG Insights 90d (#18) | Checklist [`exposicion-web/11-checklist-insights-ig.md`](exposicion-web/11-checklist-insights-ig.md); necesita app |
 
 ## Cerrados (reciente)
 
 | ID | Ítem | Cuándo |
 | --- | --- | --- |
+| — | Revisión semanal 2026-12-26 (sin cambios HTML; build OK) | 2026-12-26 |
 | — | Sitemap `lastmod` alineado al último deploy de páginas | 2026-12-10 (ajuste en revisión 2026-12-12) |
 | — | GSC/CF: 404 email + favicon cache-bust + CI Pages split | 2026-12-10 en `main` |
 | W7 | Plazo informes PDF | 2026-12-06: SIBO/IMO 24–48 hs; H. pylori ~1 semana |

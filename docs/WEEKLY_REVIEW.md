@@ -7,7 +7,7 @@ Objetivo: que Oscar sepa si el sitio y la exposición orgánica requieren atenci
 - **Preferido:** sábados ~9:00 (America/Argentina/Buenos_Aires).
 - **Revisión profunda:** Cursor Cloud Agent / Automation.
 - **Trigger manual:** pedir «revisión semanal sitio» en Cursor.
-- Este repo tiene **Issues deshabilitados**. El artefacto durable es el **PR**.
+- Este repo tiene **Issues y pull requests deshabilitados**. El artefacto durable es la **branch** pusheada.
 
 ## Qué leer primero
 
@@ -35,18 +35,20 @@ Cada ítem abierto en `docs/TODO.md` y backlog de `04-informe-y-backlog.md`.
 
 ## Artefactos (obligatorio, o la semana se pierde)
 
-El disco del Cloud Agent se borra. Un commit local o una branch sin PR **no** alcanza.
+El disco del Cloud Agent se borra. Un commit local **no** alcanza.
 
 1. Reescribir `docs/REVIEW_LATEST.md`.
 2. Actualizar `docs/TODO.md`.
 3. Branch: `chore/weekly-review-YYYY-MM-DD` (fecha ART del run).
 4. **Push** de esa branch.
-5. **Abrir PR** a `main` con título `docs: revisión semanal YYYY-MM-DD` y el resumen de 4 bloques.
+5. **No abrir PR** (deshabilitados en este repo). En el aviso ntfy incluir el link `https://github.com/gastrocaseros/gastrocaseros.github.io/compare/main...chore/weekly-review-YYYY-MM-DD`.
 6. **No** merge a `main`. Oscar mergea.
 7. `lastmod` del sitemap = fecha del último cambio real de cada URL, no la fecha de la revisión.
 8. No commitear `print/`, secretos ni PHI.
 
-Si el push o el PR fallan, el run no está completo.
+Si el push falla, el run no está completo.
+
+Si el prompt de la automation contradice este playbook, manda el playbook.
 
 ## Guardrails
 

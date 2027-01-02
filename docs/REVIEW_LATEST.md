@@ -15,7 +15,7 @@ Tres semanas sin cambios de copy en landings: en `main` solo docs de proceso (ar
 | Severidad | Hallazgo | Estado |
 | --- | --- | --- |
 | Info | Sin commits HTML/CSS en páginas desde 2026-12-10 | Estable; monitorear GSC en ventana W3b |
-| Media | **W3b** — validar CTR `imo caseros` / pylori en GSC | Medible desde **27-dic-2026**, sin vencimiento (copy en prod desde 06-12) |
+| Media | **W3b** medido: CTR landing SIBO 7.6% → 2.1%. `imo caseros` es una clínica oftalmológica | Corregido 2027-01-02 (W9) |
 | Info | `sitemap.xml` `lastmod` = 2026-12-10 | Correcto vs último cambio de contenido |
 | Info | `404.html` sin enlace footer Privacidad | Aceptable (`noindex`); opcional después |
 | Info | `print/` local sin versionar | Sin cambio (no commitear) |
@@ -27,9 +27,7 @@ Tres semanas sin cambios de copy en landings: en `main` solo docs de proceso (ar
 
 ## 3. Necesito Oscar
 
-1. **W3b (prioridad):** En GSC, comparar clics/CTR de `imo caseros` y landing pylori vs baseline (`05-gsc`: 115 imp / 0 clic en `imo caseros`) y vigilar «sibo zona oeste», que salió del title.
-2. **W8:** IG Insights 90d — checklist [`11-checklist-insights-ig.md`](exposicion-web/11-checklist-insights-ig.md).
-3. GBP: fotos diferidas; pedir reseñas en recepción (ongoing).
+1. GBP: fotos diferidas; pedir reseñas en recepción (ongoing).
 
 ## 4. Re-triar
 
@@ -38,11 +36,12 @@ Tres semanas sin cambios de copy en landings: en `main` solo docs de proceso (ar
 | W1 Bugbot ON | Cerrado |
 | W2 Automation semanal | Cerrado |
 | W3 CTR copy | En `main` 2026-12-06 |
-| W3b Validar GSC | **Abierto** — medible |
+| W3b Validar GSC | Cerrado |
+| W9 Reorientar SIBO | Cerrado; medir en W9b desde 2027-02-06 |
 | W4 GA4 key event | Cerrado |
 | W5 Atribución | Cerrado (baseline) |
 | W7 SLA informes | Cerrado en copy 2026-12-06 |
-| W8 IG Insights | **Abierto** |
+| W8 IG Insights | Cerrado |
 | K1 kit calidad | Cerrado |
 | Backlog #10 E-E-A-T | Diferido |
 | Backlog #12–15 trimestre | Sin cambio |

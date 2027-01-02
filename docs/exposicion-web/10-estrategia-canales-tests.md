@@ -25,7 +25,7 @@ Frase canónica (web / GBP / bio):
 
 | Prioridad | Canal | Inversión de tiempo | Para qué |
 |-----------|-------|---------------------|----------|
-| **P0** | Sitio + GSC (Héroe Tests) | Alta | Captar `SIBO/IMO + geo`, mejorar CTR `imo caseros` |
+| **P0** | Sitio + GSC (Héroe Tests) | Alta | Captar `SIBO/IMO + geo`, priorizar «test de SIBO zona oeste» (no `imo caseros`: es otra clínica) |
 | **P0** | GBP | Media | Fotos, reseñas, NAP, horario = web; queries “cerca” |
 | **P1** | Instagram | Baja | Autoridad + prueba social; ≤2 piezas Tests / mes |
 | **P2** | Directorios gratis (Doctoralia etc.) | Baja | Solo si aporta “gastroenterólogo Caseros” sin diluir Tests |

@@ -6,13 +6,15 @@ Fuente viva de pendientes de calidad del sitio. El backlog estratégico largo vi
 
 | ID | Ítem | Notas |
 | --- | --- | --- |
-| W3b | Validar CTR `imo caseros` / pylori en GSC | Copy en prod desde 2026-12-06. Medir desde el 27-dic-2026, sin vencimiento. Comparar contra un período igual previo y vigilar «sibo zona oeste», que salió del title |
-| W8 | IG Insights 90d (#18) | Checklist [`exposicion-web/11-checklist-insights-ig.md`](exposicion-web/11-checklist-insights-ig.md); necesita app |
+| W9b | Medir CTR de la landing SIBO tras W9 | Desde 2027-02-06. Comparar contra W3b (2,1%) y baseline (7,6%) en `05-gsc` |
 
 ## Cerrados (reciente)
 
 | ID | Ítem | Cuándo |
 | --- | --- | --- |
+| W9 | Landing SIBO reorientada a «test de SIBO zona oeste» | 2027-01-02 |
+| W3b | Validar CTR en GSC | 2027-01-02: CTR SIBO 7.6% → 2.1%; abre W9 |
+| W8 | IG Insights 90d | 2027-01-02: 14 toques al enlace; mantener ≤2 piezas/mes |
 | — | Revisión semanal 2027-01-02 (sin cambios HTML; build OK) | 2027-01-02 |
 | — | Sitemap `lastmod` al último deploy de páginas (2026-12-10) | 2026-12-13 (`bbf49d6`) |
 | — | GSC/CF: 404 email + favicon cache-bust + CI Pages split | 2026-12-10 en `main` |

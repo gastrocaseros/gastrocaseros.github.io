@@ -56,11 +56,11 @@ Estado al **2026-11-14**. Estrategia de canales: [`10-estrategia-canales-tests.m
 11. ~~Bio IG H₂/CH₄~~ (producción de contenido: rama `instagram`; nombre perfil: pendiente celular).
 
 ### Pendiente corto plazo
-5. ~~Sitio SEO: CTR SIBO/IMO (`imo caseros`) + landing pylori (title/H1/CTA WA)~~ — copy 2026-12-06; validar GSC (W3b).
+5. ~~Sitio SEO: CTR SIBO/IMO (`imo caseros`) + landing pylori (title/H1/CTA WA)~~ — copy 2026-12-06; medido 2027-01-02. W9: reorientada a «test de SIBO zona oeste»; medir desde 2027-02-06 (W9b).
 10. **E-E-A-T** (matrícula/bio/hospitales en web): diferido — OK Dra. Pest.  
 16. ~~**Atribución recepción:** “¿Cómo nos conoció?”~~ — baseline 2026-12-06: mayoría Google búsqueda + recomendación; casi nulo IG/Maps.  
 17. ~~GA4: marcar `whatsapp_click` como **key event**~~ (2026-12-06).  
-18. IG Insights 90d — checklist [`11-checklist-insights-ig.md`](11-checklist-insights-ig.md).  
+18. ~~IG Insights 90d~~ — [`insights-ig-2027-01-02.md`](insights-ig-2027-01-02.md).
 19. Highlights IG: Turnos → H. pylori → SIBO/IMO → Ubicación… (en app; detalle en rama `instagram`).  
 20. GBP: ~~horario=web~~ · ~~NAP/servicios~~ · pedir reseñas ongoing · fotos nuevas **diferido** (sin material, 2026-12-06).
 
@@ -93,7 +93,7 @@ Estado al **2026-11-14**. Estrategia de canales: [`10-estrategia-canales-tests.m
 Ver detalle en [`05-gsc-performance.md`](05-gsc-performance.md).
 
 - Tráfico real confirma Héroe **SIBO/IMO + zona oeste** (top clics: `test de sibo zona oeste`).  
-- **`imo caseros`**: 115 impresiones, 0 clics → oportunidad #1 de snippet/title.  
+- **`imo caseros`**: 115 impresiones, 0 clics → descartada 2027-01-02: es el Instituto Médico de Ojos.  
 - Home 152 clics; landing SIBO 64; pylori 13 (pos ~12).  
 - Mobile ~80% de clics.  
 - 3 no indexadas: canonical alternate + discovered/crawled not indexed (faltan URLs exactas en UI).
@@ -121,7 +121,7 @@ Ver [`08-ga4-engagement.md`](08-ga4-engagement.md).
 - Sitio Héroe ya en `main`; CTR landings (W3) y atribución recepción (W5) hechos; E-E-A-T diferido.  
 - ~~Plazo de resultados~~ — W7 cerrado: SIBO/IMO 24–48 hs; H. pylori ~1 semana.  
 
-- IG: Insights 90d pendientes (#18) — hipótesis “bajo engagement” alineada a cadencia + poco tráfico IG→sitio en GA4.
+- IG: Insights 90d medidos 2027-01-02 (14 toques al enlace). Se mantiene como soporte.
 
 ## Archivos de esta carpeta
 

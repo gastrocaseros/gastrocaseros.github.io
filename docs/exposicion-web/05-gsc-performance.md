@@ -41,8 +41,8 @@ CSV en [`gsc-exports/`](gsc-exports/).
 
 | Query | Imp. | Pos. | Acción |
 |-------|-----:|-----:|--------|
-| **imo caseros** | **115** | 10.6 | Título/snippet con IMO + Caseros; mejorar CTR |
-| **imo caseros turnos** | 10 | 8.2 | FAQ + CTA turnos en landing |
+| **imo caseros** | **115** | 10.6 | Descartada: clínica oftalmológica (ver W3b) |
+| **imo caseros turnos** | 10 | 8.2 | Descartada: clínica oftalmológica |
 | gastroenterólogo (variantes) | 39+ | ~5 | Genérico: GBP/reseñas más que nueva landing |
 | gastroenterólogo en san martín / san martin | 40 | 3–6 | Reforzar `areaServed` + copy “recibimos de San Martín” |
 | endoscopia | 30 | 3 | **No empujar** (no es oferta del sitio Caseros) |
@@ -67,8 +67,27 @@ CSV en [`gsc-exports/`](gsc-exports/).
 ## Implicaciones backlog
 
 1. Mantener Héroe = **SIBO/IMO + zona oeste/Caseros** (datos lo confirman).  
-2. Priorizar CTR de **imo caseros** (115 imp / 0 clics).  
+2. ~~Priorizar CTR de **imo caseros**~~ (descartada 2027-01-02).  
    - **Cambio 2026-12-06 (W3):** title SIBO → `Test IMO Caseros — turnos | Hidrógeno y metano | GastroCaseros`; description con “sin endoscopía” + WA; H1 lidera con IMO; CTA hero “turno IMO Caseros”. Pylori: title `… Caseros | Urea aire espirado`; H1/CTA alineados a geo + UBT. Validar en GSC a 2–4 semanas (W3b).
 3. No invertir en “endoscopia” ni keywords IOMA como promesa si no hay convenio claro.  
 4. H. pylori: mejorar posición solo con copy/FAQ; volumen bajo.  
 5. Mobile-first en cualquier cambio de snippet/title.
+
+## Medición W3b (2027-01-02)
+
+Período 2026-12-07 a 2026-12-31 (25 días). CSV en [`gsc-exports/2027-01-02/`](gsc-exports/2027-01-02/). Se compara contra el baseline de 3 meses, llevado a 25 días. Incluye fiestas y no hay export del período inmediato anterior.
+
+| | Antes (≈25 d) | Ahora | CTR antes → ahora | Pos. antes → ahora |
+| --- | --- | --- | --- | --- |
+| Sitio | 63 clics / 1003 imp | 47 / 1465 | 6.3% → 3.2% | — → 6.1 |
+| Home | 41 / 793 | 36 / 1102 | 5.2% → 3.3% | 3.8 → 4.8 |
+| SIBO | 17 / 228 | 7 / 340 | 7.6% → 2.1% | 5.6 → 8.1 |
+| Pylori | 3.5 / 39 | 2 / 161 | 9.2% → 1.2% | 12.4 → 9.6 |
+| `test de sibo zona oeste` | 2.4 / 19 | 2 / 10 | 12.9% → 20% | 4.0 → 2.3 |
+| `imo caseros` | 0 / 31 | 0 / 49 | 0% → 0% | 10.6 → 8.6 |
+
+- **`imo caseros` es otra clínica:** Instituto Médico de Ojos, sede Caseros (oftalmología). Aparece también `clinica imo caseros`. Acumula 0 clics. Dejar de optimizar para esa búsqueda.
+- `test de aire espirado zona oeste`: 16 imp, pos 2.4, 0 clics.
+- `test de aire espirado para helicobacter pylori precio`: 22 imp, pos 3.6, 0 clics. No hay precio documentado.
+- Solo 5 de 47 clics tienen búsqueda visible.
+- **Cambio 2027-01-02 (W9):** title SIBO → `Test de SIBO zona oeste | Aire espirado en Caseros | GastroCaseros`, con description, H1, CTA y FAQ alineados. Medir desde 2027-02-06.

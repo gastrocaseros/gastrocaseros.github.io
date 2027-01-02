@@ -87,7 +87,7 @@ Buscar y actualizar según relevancia del servicio:
 
 - Voz **institucional** (consultorio / GastroCaseros), no primera persona de la médica como marca.
 - Geo: Caseros, Tres de Febrero, zona oeste del GBA en hero/SEO cuando aplique.
-- **SIBO e IMO** siempre mencionados juntos cuando el tema sea sobrecrecimiento / aire espirado digestivo.
+- **SIBO e IMO** siempre mencionados juntos cuando el tema sea sobrecrecimiento / aire espirado digestivo. No apuntar a «IMO Caseros»: es el nombre de una clínica oftalmológica.
 - CTAs suaves (“Agendar”, “Consultar”, “Más Info”); redacción médica revisada (ayuno, “sin endoscopía”, erradicación, etc.).
 - WhatsApp: número `5491124573240`, textos **URL-encoded** en `wa.me`.
 - `trackWA`: labels únicos por página y ubicación; convención `{contexto}_{slug}` — ver [reference.md](reference.md).
